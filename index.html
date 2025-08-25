@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Setting the character encoding for the document to UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Viewport settings for responsive design (ensures proper scaling on mobile devices) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title of the page that will appear on the browser tab -->
+    <title>jsgame</title>
+    
+    <!-- Linking the external CSS file to style the webpage -->
+    <link rel="stylesheet" href="./game.css">
+</head>
+
+<body>
+    <!-- Main container for the game content -->
+    <div class="container">
+        <!-- Header for the random number generator section -->
+        <h1 class="header">Random Number Generator</h1>
+        
+        <!-- Content area where the random number will be displayed -->
+        <div class="content">
+            <!-- This element displays the generated random number, initially set to 0 -->
+            <h1 class="cnttxt">0</h1>
+        </div>
+        
+        <!-- Section where users can input their range for the random number generator -->
+        <div class="sec2">
+            <!-- Header for the range input section -->
+            <h1 class="header">You can enter a specific range</h1>
+            
+            <!-- Input field for the starting value of the range -->
+            <input type="number" class="start input" placeholder="start">
+            
+            <!-- Input field for the ending value of the range -->
+            <input type="number" class="end input" placeholder="end">
+        </div>
+    </div>
+
+    <!-- Tray section containing the action buttons for the game -->
+    <div class="tray">
+        <!-- Button to trigger the random number generation -->
+        <button class="btn gene">Generate</button>
+        
+        <!-- Button to reset the random number and input fields -->
+        <button class="btn reset">Reset</button>
+    </div>
+
+    <!-- Linking the external JavaScript file to add interactivity to the page -->
+    <script src="./game.js"></script>
+</body>
+
+</html>

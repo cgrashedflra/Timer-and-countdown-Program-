@@ -1,0 +1,86 @@
+/* Reset margin and padding for all elements to ensure consistent styling */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container that holds all the content */
+.container {
+    margin: auto; /* Center the container horizontally */
+    padding: 10%; /* Add padding around the container */
+    display: flex; /* Use flexbox for layout */
+    flex-direction: column; /* Stack the children (elements) vertically */
+    align-items: center; /* Center align the children horizontally */
+    gap: 20px; /* Add space between each child */
+}
+
+/* Styling for the content area that holds the random number */
+.content {
+    height: 100px; /* Fixed height for the content area */
+    width: 400px; /* Fixed width for the content area */
+    border: 2px solid black; /* Black border around the content area */
+    border-radius: 15px; /* Rounded corners for the content area */
+    display: flex; /* Enable flexbox to position content */
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    padding: 10px; /* Padding inside the content area */
+}
+
+/* Styling for the random number text */
+.cnttxt {
+    font-size: 2rem; /* Set the font size to 2rem */
+    text-align: center; /* Center the text */
+    margin: 0; /* Remove default margins */
+    padding: 0; /* Remove default padding */
+}
+
+/* Styling for buttons */
+.btn {
+    height: 40px; /* Button height */
+    width: 100px; /* Button width */
+    border-radius: 10px; /* Rounded corners for the buttons */
+    background-color: #3498db; /* Button background color */
+    color: white; /* White text color */
+    padding: 10px 20px; /* Padding inside the buttons */
+    border: none; /* Remove border */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out; /* Smooth transition for interaction */
+}
+
+/* Button active state (when clicked) */
+.btn:active {
+    transform: scale(0.95); /* Slightly shrink the button */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Add a subtle shadow */
+}
+
+/* Styling for input fields */
+.input {
+    width: 200px; /* Set the width of the input fields */
+    height: 50px; /* Set the height of the input fields */
+    padding: 10px; /* Add padding inside the input fields */
+    font-size: 18px; /* Set the font size of the input text */
+    border: 2px solid #4FC1E9; /* Light blue border around the input */
+    border-radius: 10px; /* Rounded corners for the input fields */
+    outline: none; /* Remove the default outline when the input is focused */
+    transition: all 0.3s ease; /* Smooth transition for focus effect */
+}
+
+/* Input fields focus state */
+.input:focus {
+    border-color: #7A57D1; /* Change border color to purple when focused */
+    box-shadow: 0 0 10px rgba(122, 87, 209, 0.5); /* Add a soft purple glow around the input */
+}
+
+/* Tray (footer) section that holds the action buttons */
+.tray {
+    display: flex; /* Use flexbox for the layout */
+    justify-content: space-around; /* Space out the buttons evenly */
+    position: fixed; /* Fix the tray to the bottom of the screen */
+    bottom: 0; /* Align it to the bottom */
+    left: 0; /* Align it to the left */
+    width: 100%; /* Make it span the entire width of the screen */
+    background: white; /* White background for the tray */
+    padding: 10px; /* Padding inside the tray */
+    text-align: center; /* Center align the buttons inside the tray */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1); /* Add subtle shadow above the tray */
+}
